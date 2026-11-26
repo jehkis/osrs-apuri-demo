@@ -1,0 +1,1213 @@
+{
+ "luotu": 1795676547033,
+ "tilanne": {
+  "yhteenveto": {
+   "kc": 1102,
+   "tavoite": 15000,
+   "osuus": 0.07346666666666667,
+   "projektissa": 219,
+   "viikossa": 166,
+   "valmistuu": "2030-12-19T19:15:32.487Z",
+   "gp": 10270108,
+   "gpArvio": 244751257.30567557,
+   "gpBosseja": 5,
+   "uniikkejaSaatu": 4,
+   "uniikkejaYhteensa": 24,
+   "paivitetty": "2026-11-26T07:02:27.033Z"
+  },
+  "kassa": {
+   "gp": 10270108,
+   "tavoite": 316008000,
+   "osuus": 0.032499518999519,
+   "odotettu": 12701065,
+   "tuuri": 0.8086021132873503,
+   "bossit": [
+    {
+     "id": "giant_mole",
+     "nimi": "Giant Mole",
+     "gp": 1002479,
+     "tappoja": 338,
+     "gpTappo": 3659,
+     "tavoite": 10977000,
+     "odotettu": 1236742,
+     "erittely": [
+      {
+       "nimi": "Mole claw",
+       "gp": 1646
+      },
+      {
+       "nimi": "Mole skin",
+       "gp": 1185
+      },
+      {
+       "nimi": "Big bones",
+       "gp": 261
+      },
+      {
+       "nimi": "Coins",
+       "gp": 567
+      }
+     ]
+    },
+    {
+     "id": "sarachnis",
+     "nimi": "Sarachnis",
+     "gp": 4445724,
+     "tappoja": 243,
+     "gpTappo": 19530,
+     "tavoite": 58590000,
+     "odotettu": 4745790,
+     "erittely": [
+      {
+       "nimi": "Coins",
+       "gp": 3648
+      },
+      {
+       "nimi": "Rune med helm",
+       "gp": 9244
+      },
+      {
+       "nimi": "Dragon bones",
+       "gp": 1765
+      },
+      {
+       "nimi": "Grimy ranarr weed",
+       "gp": 4873
+      }
+     ]
+    },
+    {
+     "id": "lunar_chests",
+     "nimi": "Moons of Peril",
+     "gp": 1962325,
+     "tappoja": 83,
+     "gpTappo": 29168,
+     "tavoite": 87504000,
+     "odotettu": 2420944,
+     "erittely": [
+      {
+       "nimi": "Coins",
+       "gp": 18666
+      },
+      {
+       "nimi": "Rune pickaxe",
+       "gp": 7501
+      },
+      {
+       "nimi": "Sun-kissed bones",
+       "gp": 3001
+      }
+     ]
+    },
+    {
+     "id": "mad_angel",
+     "nimi": "Mad Angel",
+     "gp": 2133063,
+     "tappoja": 67,
+     "gpTappo": 43967,
+     "tavoite": 131901000,
+     "odotettu": 2945789,
+     "erittely": [
+      {
+       "nimi": "Coins",
+       "gp": 16184
+      },
+      {
+       "nimi": "Death rune",
+       "gp": 166
+      },
+      {
+       "nimi": "Rune platebody",
+       "gp": 27617
+      }
+     ]
+    },
+    {
+     "id": "amoxliatl",
+     "nimi": "Amoxliatl",
+     "gp": 726517,
+     "tappoja": 150,
+     "gpTappo": 9012,
+     "tavoite": 27036000,
+     "odotettu": 1351800,
+     "erittely": [
+      {
+       "nimi": "Coins",
+       "gp": 8032
+      },
+      {
+       "nimi": "Water rune",
+       "gp": 3
+      },
+      {
+       "nimi": "Coal",
+       "gp": 122
+      },
+      {
+       "nimi": "Uncut sapphire",
+       "gp": 855
+      }
+     ]
+    }
+   ]
+  },
+  "bossit": [
+   {
+    "id": "giant_mole",
+    "nimi": "Giant Mole",
+    "lempinimi": "Myyrä",
+    "wiki": "Giant_Mole",
+    "kuva": "Giant Mole.png",
+    "kc": 423,
+    "alkuKc": 352,
+    "kcLahde": {
+     "lahde": "events",
+     "aika": "2026-11-24T03:02:27.033Z"
+    },
+    "osuus": 0.141,
+    "virstanpylvaat": {
+     "saavutetut": [
+      100,
+      250
+     ],
+     "seuraava": 500,
+     "puuttuu": 77
+    },
+    "kayra": [
+     {
+      "aika": "2026-10-29T07:02:27.033Z",
+      "kc": 189
+     },
+     {
+      "aika": "2026-10-30T03:02:27.033Z",
+      "kc": 202
+     },
+     {
+      "aika": "2026-10-31T03:02:27.033Z",
+      "kc": 213
+     },
+     {
+      "aika": "2026-11-03T03:02:27.033Z",
+      "kc": 231
+     },
+     {
+      "aika": "2026-11-04T03:02:27.033Z",
+      "kc": 251
+     },
+     {
+      "aika": "2026-11-05T03:02:27.033Z",
+      "kc": 265
+     },
+     {
+      "aika": "2026-11-07T03:02:27.033Z",
+      "kc": 285
+     },
+     {
+      "aika": "2026-11-08T03:02:27.033Z",
+      "kc": 294
+     },
+     {
+      "aika": "2026-11-10T03:02:27.033Z",
+      "kc": 307
+     },
+     {
+      "aika": "2026-11-13T03:02:27.033Z",
+      "kc": 328
+     },
+     {
+      "aika": "2026-11-14T03:02:27.033Z",
+      "kc": 338
+     },
+     {
+      "aika": "2026-11-16T03:02:27.033Z",
+      "kc": 352
+     },
+     {
+      "aika": "2026-11-18T03:02:27.033Z",
+      "kc": 364
+     },
+     {
+      "aika": "2026-11-19T03:02:27.033Z",
+      "kc": 387
+     },
+     {
+      "aika": "2026-11-22T03:02:27.033Z",
+      "kc": 397
+     },
+     {
+      "aika": "2026-11-23T03:02:27.033Z",
+      "kc": 412
+     },
+     {
+      "aika": "2026-11-24T03:02:27.033Z",
+      "kc": 423
+     },
+     {
+      "aika": "2026-11-26T07:02:27.033Z",
+      "kc": 423
+     }
+    ],
+    "tahti": {
+     "viikossa": 58.5,
+     "pohjaPv": 28
+    },
+    "valmistuu": "2027-09-30T15:39:22.417Z",
+    "uniikit": [
+     {
+      "nimi": "Baby mole",
+      "harvinaisuus": 3000,
+      "pet": true,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Baby Mole.png",
+      "saadut": [],
+      "kuivana": 423,
+      "kertaa": 0.141,
+      "todennakoisyys": 0.1315311020978055,
+      "odotettu": 0.141
+     },
+     {
+      "nimi": "Long bone",
+      "harvinaisuus": 400,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Long bone.png",
+      "saadut": [
+       {
+        "id": 1,
+        "kc": 188,
+        "aika": "2026-10-29T03:02:27.033Z"
+       },
+       {
+        "id": 4,
+        "kc": 402,
+        "aika": "2026-11-23T03:02:27.033Z"
+       }
+      ],
+      "kuivana": 21,
+      "kertaa": 0.0525,
+      "todennakoisyys": 0.05120804943496604,
+      "odotettu": 1.0575
+     },
+     {
+      "nimi": "Curved bone",
+      "harvinaisuus": 5012.5,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Curved bone.png",
+      "saadut": [],
+      "kuivana": 423,
+      "kertaa": 0.08438902743142145,
+      "todennakoisyys": 0.0809340959474596,
+      "odotettu": 0.08438902743142145
+     }
+    ],
+    "lootti": {
+     "tappoja": 338,
+     "arvo": 1002479,
+     "perTappo": 2965.914201183432,
+     "arvio3000": 8897742.603550296,
+     "alku": "2026-10-15T07:02:27.033Z",
+     "parhaat": [
+      {
+       "nimi": "Mole claw",
+       "maara": 377,
+       "arvo": 540265
+      },
+      {
+       "nimi": "Mole skin",
+       "maara": 262,
+       "arvo": 243136
+      },
+      {
+       "nimi": "Coins",
+       "maara": 288,
+       "arvo": 153343
+      },
+      {
+       "nimi": "Big bones",
+       "maara": 348,
+       "arvo": 65735
+      }
+     ]
+    }
+   },
+   {
+    "id": "sarachnis",
+    "nimi": "Sarachnis",
+    "lempinimi": "Sararis",
+    "wiki": "Sarachnis",
+    "kuva": "Sarachnis.png",
+    "kc": 304,
+    "alkuKc": 232,
+    "kcLahde": {
+     "lahde": "events",
+     "aika": "2026-11-25T03:02:27.033Z"
+    },
+    "osuus": 0.10133333333333333,
+    "virstanpylvaat": {
+     "saavutetut": [
+      100,
+      250
+     ],
+     "seuraava": 500,
+     "puuttuu": 196
+    },
+    "kayra": [
+     {
+      "aika": "2026-10-29T07:02:27.033Z",
+      "kc": 103
+     },
+     {
+      "aika": "2026-10-30T03:02:27.033Z",
+      "kc": 116
+     },
+     {
+      "aika": "2026-11-01T03:02:27.033Z",
+      "kc": 131
+     },
+     {
+      "aika": "2026-11-02T03:02:27.033Z",
+      "kc": 147
+     },
+     {
+      "aika": "2026-11-03T03:02:27.033Z",
+      "kc": 155
+     },
+     {
+      "aika": "2026-11-06T03:02:27.033Z",
+      "kc": 170
+     },
+     {
+      "aika": "2026-11-08T03:02:27.033Z",
+      "kc": 179
+     },
+     {
+      "aika": "2026-11-10T03:02:27.033Z",
+      "kc": 186
+     },
+     {
+      "aika": "2026-11-13T03:02:27.033Z",
+      "kc": 194
+     },
+     {
+      "aika": "2026-11-14T03:02:27.033Z",
+      "kc": 206
+     },
+     {
+      "aika": "2026-11-15T03:02:27.033Z",
+      "kc": 222
+     },
+     {
+      "aika": "2026-11-17T03:02:27.033Z",
+      "kc": 232
+     },
+     {
+      "aika": "2026-11-18T03:02:27.033Z",
+      "kc": 238
+     },
+     {
+      "aika": "2026-11-19T03:02:27.033Z",
+      "kc": 254
+     },
+     {
+      "aika": "2026-11-20T03:02:27.033Z",
+      "kc": 269
+     },
+     {
+      "aika": "2026-11-21T03:02:27.033Z",
+      "kc": 284
+     },
+     {
+      "aika": "2026-11-24T03:02:27.033Z",
+      "kc": 293
+     },
+     {
+      "aika": "2026-11-25T03:02:27.033Z",
+      "kc": 304
+     },
+     {
+      "aika": "2026-11-26T07:02:27.033Z",
+      "kc": 304
+     }
+    ],
+    "tahti": {
+     "viikossa": 50.25,
+     "pohjaPv": 28
+    },
+    "valmistuu": "2027-12-06T20:32:00.167Z",
+    "uniikit": [
+     {
+      "nimi": "Sarachnis cudgel",
+      "harvinaisuus": 384,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Sarachnis cudgel.png",
+      "saadut": [
+       {
+        "id": 6,
+        "kc": 297,
+        "aika": "2026-11-25T03:02:27.033Z"
+       }
+      ],
+      "kuivana": 7,
+      "kertaa": 0.018229166666666668,
+      "todennakoisyys": 0.018087367817144817,
+      "odotettu": 0.7916666666666666
+     },
+     {
+      "nimi": "Jar of eyes",
+      "harvinaisuus": 2000,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Jar of Eyes.png",
+      "saadut": [
+       {
+        "id": 2,
+        "kc": 141,
+        "aika": "2026-11-02T03:02:27.033Z"
+       }
+      ],
+      "kuivana": 163,
+      "kertaa": 0.0815,
+      "todennakoisyys": 0.0782860765210669,
+      "odotettu": 0.152
+     },
+     {
+      "nimi": "Sraracha",
+      "harvinaisuus": 3000,
+      "pet": true,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Sraracha.png",
+      "saadut": [],
+      "kuivana": 304,
+      "kertaa": 0.10133333333333333,
+      "todennakoisyys": 0.09638349251208667,
+      "odotettu": 0.10133333333333333
+     }
+    ],
+    "lootti": {
+     "tappoja": 243,
+     "arvo": 4445724,
+     "perTappo": 18295.16049382716,
+     "arvio3000": 54885481.48148148,
+     "alku": "2026-10-15T07:02:27.033Z",
+     "parhaat": [
+      {
+       "nimi": "Rune med helm",
+       "maara": 313,
+       "arvo": 2393397
+      },
+      {
+       "nimi": "Coins",
+       "maara": 236,
+       "arvo": 928982
+      },
+      {
+       "nimi": "Grimy ranarr weed",
+       "maara": 208,
+       "arvo": 749728
+      },
+      {
+       "nimi": "Dragon bones",
+       "maara": 257,
+       "arvo": 373617
+      }
+     ]
+    }
+   },
+   {
+    "id": "lunar_chests",
+    "nimi": "Moons of Peril",
+    "lempinimi": "Moon",
+    "wiki": "Moons_of_Peril",
+    "kuva": "Eclipse Moon.png",
+    "kc": 104,
+    "alkuKc": 74,
+    "kcLahde": {
+     "lahde": "events",
+     "aika": "2026-11-26T03:02:27.033Z"
+    },
+    "osuus": 0.034666666666666665,
+    "virstanpylvaat": {
+     "saavutetut": [
+      100
+     ],
+     "seuraava": 250,
+     "puuttuu": 146
+    },
+    "kayra": [
+     {
+      "aika": "2026-10-29T07:02:27.033Z",
+      "kc": 42
+     },
+     {
+      "aika": "2026-10-31T03:02:27.033Z",
+      "kc": 45
+     },
+     {
+      "aika": "2026-11-01T03:02:27.033Z",
+      "kc": 48
+     },
+     {
+      "aika": "2026-11-05T03:02:27.033Z",
+      "kc": 51
+     },
+     {
+      "aika": "2026-11-06T03:02:27.033Z",
+      "kc": 56
+     },
+     {
+      "aika": "2026-11-08T03:02:27.033Z",
+      "kc": 59
+     },
+     {
+      "aika": "2026-11-09T03:02:27.033Z",
+      "kc": 61
+     },
+     {
+      "aika": "2026-11-10T03:02:27.033Z",
+      "kc": 64
+     },
+     {
+      "aika": "2026-11-11T03:02:27.033Z",
+      "kc": 66
+     },
+     {
+      "aika": "2026-11-12T03:02:27.033Z",
+      "kc": 70
+     },
+     {
+      "aika": "2026-11-16T03:02:27.033Z",
+      "kc": 74
+     },
+     {
+      "aika": "2026-11-19T03:02:27.033Z",
+      "kc": 77
+     },
+     {
+      "aika": "2026-11-20T03:02:27.033Z",
+      "kc": 81
+     },
+     {
+      "aika": "2026-11-21T03:02:27.033Z",
+      "kc": 85
+     },
+     {
+      "aika": "2026-11-23T03:02:27.033Z",
+      "kc": 91
+     },
+     {
+      "aika": "2026-11-24T03:02:27.033Z",
+      "kc": 97
+     },
+     {
+      "aika": "2026-11-25T03:02:27.033Z",
+      "kc": 102
+     },
+     {
+      "aika": "2026-11-26T03:02:27.033Z",
+      "kc": 104
+     },
+     {
+      "aika": "2026-11-26T07:02:27.033Z",
+      "kc": 104
+     }
+    ],
+    "tahti": {
+     "viikossa": 15.5,
+     "pohjaPv": 28
+    },
+    "valmistuu": "2030-06-26T03:56:38.645Z",
+    "uniikit": [
+     {
+      "nimi": "Dual macuahuitl",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blood Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Dual macuahuitl.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blood Moon helm",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blood Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blood Moon helm.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blood Moon chestplate",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blood Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blood Moon chestplate.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blood Moon tassets",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blood Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blood Moon tassets.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blue Moon spear",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blue Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blue Moon spear.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blue Moon helm",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blue Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blue Moon helm.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blue Moon chestplate",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blue Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blue Moon chestplate.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Blue Moon tassets",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Blue Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Blue Moon tassets.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Eclipse atlatl",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Eclipse Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Eclipse atlatl.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Eclipse Moon helm",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Eclipse Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Eclipse Moon helm.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Eclipse Moon chestplate",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Eclipse Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Eclipse Moon chestplate.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     },
+     {
+      "nimi": "Eclipse Moon tassets",
+      "harvinaisuus": 224,
+      "pet": false,
+      "ryhma": "Eclipse Moon",
+      "huomio": "Sarja 1/56 per kuu, ei tuplia ennen kuin sarja on täysi",
+      "kuva": "Eclipse Moon tassets.png",
+      "saadut": [],
+      "kuivana": 104,
+      "kertaa": 0.4642857142857143,
+      "todennakoisyys": 0.37206910669171644,
+      "odotettu": 0.46428571428571425
+     }
+    ],
+    "lootti": {
+     "tappoja": 83,
+     "arvo": 1962325,
+     "perTappo": 23642.469879518074,
+     "arvio3000": 70927409.63855422,
+     "alku": "2026-10-15T07:02:27.033Z",
+     "parhaat": [
+      {
+       "nimi": "Coins",
+       "maara": 76,
+       "arvo": 1156689
+      },
+      {
+       "nimi": "Rune pickaxe",
+       "maara": 75,
+       "arvo": 555640
+      },
+      {
+       "nimi": "Sun-kissed bones",
+       "maara": 79,
+       "arvo": 249996
+      }
+     ]
+    }
+   },
+   {
+    "id": "mad_angel",
+    "nimi": "Mad Angel",
+    "lempinimi": "Hullu enkeli",
+    "wiki": "Mad_Angel",
+    "kuva": "Mad Angel.webp",
+    "kc": 84,
+    "alkuKc": 61,
+    "kcLahde": {
+     "lahde": "events",
+     "aika": "2026-11-26T03:02:27.033Z"
+    },
+    "osuus": 0.028,
+    "virstanpylvaat": {
+     "saavutetut": [],
+     "seuraava": 100,
+     "puuttuu": 16
+    },
+    "kayra": [
+     {
+      "aika": "2026-10-29T07:02:27.033Z",
+      "kc": 29
+     },
+     {
+      "aika": "2026-10-30T03:02:27.033Z",
+      "kc": 33
+     },
+     {
+      "aika": "2026-10-31T03:02:27.033Z",
+      "kc": 36
+     },
+     {
+      "aika": "2026-11-01T03:02:27.033Z",
+      "kc": 39
+     },
+     {
+      "aika": "2026-11-02T03:02:27.033Z",
+      "kc": 41
+     },
+     {
+      "aika": "2026-11-04T03:02:27.033Z",
+      "kc": 43
+     },
+     {
+      "aika": "2026-11-06T03:02:27.033Z",
+      "kc": 47
+     },
+     {
+      "aika": "2026-11-11T03:02:27.033Z",
+      "kc": 50
+     },
+     {
+      "aika": "2026-11-12T03:02:27.033Z",
+      "kc": 52
+     },
+     {
+      "aika": "2026-11-13T03:02:27.033Z",
+      "kc": 54
+     },
+     {
+      "aika": "2026-11-15T03:02:27.033Z",
+      "kc": 58
+     },
+     {
+      "aika": "2026-11-16T03:02:27.033Z",
+      "kc": 61
+     },
+     {
+      "aika": "2026-11-18T03:02:27.033Z",
+      "kc": 65
+     },
+     {
+      "aika": "2026-11-19T03:02:27.033Z",
+      "kc": 67
+     },
+     {
+      "aika": "2026-11-20T03:02:27.033Z",
+      "kc": 69
+     },
+     {
+      "aika": "2026-11-21T03:02:27.033Z",
+      "kc": 72
+     },
+     {
+      "aika": "2026-11-22T03:02:27.033Z",
+      "kc": 74
+     },
+     {
+      "aika": "2026-11-24T03:02:27.033Z",
+      "kc": 77
+     },
+     {
+      "aika": "2026-11-25T03:02:27.033Z",
+      "kc": 81
+     },
+     {
+      "aika": "2026-11-26T03:02:27.033Z",
+      "kc": 84
+     },
+     {
+      "aika": "2026-11-26T07:02:27.033Z",
+      "kc": 84
+     }
+    ],
+    "tahti": {
+     "viikossa": 13.75,
+     "pohjaPv": 28
+    },
+    "valmistuu": "2030-12-19T19:15:32.487Z",
+    "uniikit": [
+     {
+      "nimi": "Hallowfell",
+      "harvinaisuus": 127,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Hallowfell.png",
+      "saadut": [],
+      "kuivana": 84,
+      "kertaa": 0.6614173228346457,
+      "todennakoisyys": 0.4852299992695498,
+      "odotettu": 0.6614173228346456
+     },
+     {
+      "nimi": "Jar of Light",
+      "harvinaisuus": 1000,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Jar of Light.png",
+      "saadut": [],
+      "kuivana": 84,
+      "kertaa": 0.084,
+      "todennakoisyys": 0.08060738496902065,
+      "odotettu": 0.084
+     },
+     {
+      "nimi": "Aggy",
+      "harvinaisuus": 2000,
+      "pet": true,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Aggy.png",
+      "saadut": [],
+      "kuivana": 84,
+      "kertaa": 0.042,
+      "todennakoisyys": 0.04114029086461746,
+      "odotettu": 0.042
+     }
+    ],
+    "lootti": {
+     "tappoja": 67,
+     "arvo": 2133063,
+     "perTappo": 31836.761194029852,
+     "arvio3000": 95510283.58208956,
+     "alku": "2026-10-15T07:02:27.033Z",
+     "parhaat": [
+      {
+       "nimi": "Rune platebody",
+       "maara": 72,
+       "arvo": 1780187
+      },
+      {
+       "nimi": "Coins",
+       "maara": 33,
+       "arvo": 347863
+      },
+      {
+       "nimi": "Death rune",
+       "maara": 39,
+       "arvo": 5013
+      }
+     ]
+    }
+   },
+   {
+    "id": "amoxliatl",
+    "nimi": "Amoxliatl",
+    "lempinimi": "Amox",
+    "wiki": "Amoxliatl",
+    "kuva": "Amoxliatl.png",
+    "kc": 187,
+    "alkuKc": 164,
+    "kcLahde": {
+     "lahde": "wom",
+     "aika": "2026-11-24T03:02:27.033Z"
+    },
+    "osuus": 0.06233333333333333,
+    "virstanpylvaat": {
+     "saavutetut": [
+      100
+     ],
+     "seuraava": 250,
+     "puuttuu": 63
+    },
+    "kayra": [
+     {
+      "aika": "2026-10-29T07:02:27.033Z",
+      "kc": 75
+     },
+     {
+      "aika": "2026-10-30T03:02:27.033Z",
+      "kc": 82
+     },
+     {
+      "aika": "2026-11-02T03:02:27.033Z",
+      "kc": 94
+     },
+     {
+      "aika": "2026-11-03T03:02:27.033Z",
+      "kc": 102
+     },
+     {
+      "aika": "2026-11-04T03:02:27.033Z",
+      "kc": 109
+     },
+     {
+      "aika": "2026-11-05T03:02:27.033Z",
+      "kc": 115
+     },
+     {
+      "aika": "2026-11-07T03:02:27.033Z",
+      "kc": 121
+     },
+     {
+      "aika": "2026-11-09T03:02:27.033Z",
+      "kc": 132
+     },
+     {
+      "aika": "2026-11-10T03:02:27.033Z",
+      "kc": 141
+     },
+     {
+      "aika": "2026-11-11T03:02:27.033Z",
+      "kc": 150
+     },
+     {
+      "aika": "2026-11-13T03:02:27.033Z",
+      "kc": 156
+     },
+     {
+      "aika": "2026-11-15T03:02:27.033Z",
+      "kc": 164
+     },
+     {
+      "aika": "2026-11-18T03:02:27.033Z",
+      "kc": 171
+     },
+     {
+      "aika": "2026-11-19T03:02:27.033Z",
+      "kc": 175
+     },
+     {
+      "aika": "2026-11-21T03:02:27.033Z",
+      "kc": 181
+     },
+     {
+      "aika": "2026-11-24T03:02:27.033Z",
+      "kc": 187
+     },
+     {
+      "aika": "2026-11-26T07:02:27.033Z",
+      "kc": 187
+     }
+    ],
+    "tahti": {
+     "viikossa": 28,
+     "pohjaPv": 28
+    },
+    "valmistuu": "2028-10-29T13:02:27.033Z",
+    "uniikit": [
+     {
+      "nimi": "Pendant of Ates (inert)",
+      "harvinaisuus": 25,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Pendant of Ates (inert).png",
+      "saadut": [],
+      "kuivana": 187,
+      "kertaa": 7.48,
+      "todennakoisyys": 0.9995161390448589,
+      "odotettu": 7.48
+     },
+     {
+      "nimi": "Glacial temotli",
+      "harvinaisuus": 100,
+      "pet": false,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Glacial temotli.png",
+      "saadut": [
+       {
+        "id": 3,
+        "kc": 97,
+        "aika": "2026-11-03T03:02:27.033Z"
+       }
+      ],
+      "kuivana": 90,
+      "kertaa": 0.9,
+      "todennakoisyys": 0.5952680273216762,
+      "odotettu": 1.87
+     },
+     {
+      "nimi": "Moxi",
+      "harvinaisuus": 3000,
+      "pet": true,
+      "ryhma": null,
+      "huomio": null,
+      "kuva": "Moxi.png",
+      "saadut": [],
+      "kuivana": 187,
+      "kertaa": 0.06233333333333333,
+      "todennakoisyys": 0.060440118498175766,
+      "odotettu": 0.06233333333333333
+     }
+    ],
+    "lootti": {
+     "tappoja": 150,
+     "arvo": 726517,
+     "perTappo": 4843.446666666667,
+     "arvio3000": 14530340,
+     "alku": "2026-10-15T07:02:27.033Z",
+     "parhaat": [
+      {
+       "nimi": "Coins",
+       "maara": 124,
+       "arvo": 594900
+      },
+      {
+       "nimi": "Uncut sapphire",
+       "maara": 154,
+       "arvo": 119157
+      },
+      {
+       "nimi": "Coal",
+       "maara": 123,
+       "arvo": 11940
+      },
+      {
+       "nimi": "Water rune",
+       "maara": 157,
+       "arvo": 520
+      }
+     ]
+    }
+   }
+  ],
+  "viimeisimmat": [
+   {
+    "id": 6,
+    "bossi": "sarachnis",
+    "esine": "Sarachnis cudgel",
+    "kc": 297,
+    "aika": "2026-11-25T03:02:27.033Z",
+    "bossiNimi": "Sarachnis"
+   },
+   {
+    "id": 4,
+    "bossi": "giant_mole",
+    "esine": "Long bone",
+    "kc": 402,
+    "aika": "2026-11-23T03:02:27.033Z",
+    "bossiNimi": "Giant Mole"
+   },
+   {
+    "id": 5,
+    "bossi": "lunar_chests",
+    "esine": "Blood moon helm",
+    "kc": 63,
+    "aika": "2026-11-10T03:02:27.033Z",
+    "bossiNimi": "Moons of Peril"
+   },
+   {
+    "id": 3,
+    "bossi": "amoxliatl",
+    "esine": "Glacial temotli",
+    "kc": 97,
+    "aika": "2026-11-03T03:02:27.033Z",
+    "bossiNimi": "Amoxliatl"
+   },
+   {
+    "id": 2,
+    "bossi": "sarachnis",
+    "esine": "Jar of eyes",
+    "kc": 141,
+    "aika": "2026-11-02T03:02:27.033Z",
+    "bossiNimi": "Sarachnis"
+   },
+   {
+    "id": 1,
+    "bossi": "giant_mole",
+    "esine": "Long bone",
+    "kc": 188,
+    "aika": "2026-10-29T03:02:27.033Z",
+    "bossiNimi": "Giant Mole"
+   }
+  ],
+  "wom": {
+   "paivitetty": "2026-11-26T06:37:27.033Z",
+   "virhe": null
+  }
+ }
+}
